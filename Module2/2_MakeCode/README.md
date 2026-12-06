@@ -46,7 +46,7 @@ J'aimerais éventuellement explorer davantage les possibilités de création de 
 
 ## Gérer plusieurs actions simultanément
 
-Ce que j'ai trouvé le plus difficile dans cette expérimentation a été de gérer le fonctionnement des trois couleurs pendant la course. Je devais faire en sorte que chacune avance à sa propre vitesse, sans que les mouvements des autres soient affectés.
+C'était de façon générale pas un projet très dépéhisant pour moi, car j'ai déjà fait de la programmation dans le passé. Cependant, j'ai tout de même eu quelques défits. Ce que j'ai trouvé le plus difficile dans cette expérimentation à été de gérer le fonctionnement des trois couleurs pendant la course. Je devais faire en sorte que chacune avance à sa propre vitesse, sans que les mouvements des autres soient affectés.
 
 Pour y arriver, j'ai créé des variables distinctes pour chaque couleur, notamment pour leur position, leur vitesse et leur temps d'avancement. J'ai utilisé des conditions pour déterminer quand chaque couleur devait avancer d'une position.
 
