@@ -1,5 +1,5 @@
 # Cours 1 — Module 1
-## Tamagotchi fleur 🌱
+## Tamagotchi fleur 
 
 ### Description de l'exercice
 
