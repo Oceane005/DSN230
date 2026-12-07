@@ -12,8 +12,8 @@ Il documente mes exercices, mes expérimentations, mes apprentissages et mes ré
 ## Modules
 
 - [Module 1 — Exercices](Module-1/)
-- [Module 2 — Réflexions](Module-2/)
-- [Module 3 — Processus de création](Module-3/)
+- [Module2 — Réflexions](Module-2/)
+- [Module3 — Processus de création](Module-3/)
 
 ## Projet final : À CŒUR OUVERT
 
