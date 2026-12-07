@@ -22,4 +22,4 @@ Même si je n'ai pas poussé cette expérimentation aussi loin que je l'aurais s
 
 ## Fichiers du projet
 
-Voir dossier "Code" et "Image"
+Voir dossie "Image"
