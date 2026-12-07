@@ -1,4 +1,4 @@
-# Module 3 — E-textile 🧵
+# Module 3 — E-textile 
 
 ## Description de l'exercice
 
