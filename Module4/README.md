@@ -1,10 +1,10 @@
-# Module 4 — Projet final : À CŒUR OUVERT
+# Projet final — À CŒUR OUVERT
 
 ---
 
 ## Présentation du projet
 
-Pour notre projet final, nous avons créé **À CŒUR OUVERT**, une installation interactive qui cherchait à créer un sentiment de connexion entre deux personnes.
+Pour notre projet final, nous avons créé **À CŒUR OUVERT**, une installation interactive qui cherche à créer un sentiment de connexion entre une personne et son propre rythme cardiaque.
 
 L'idée initiale était de permettre à une personne de ressentir le battement de cœur d'une autre, même sans contact direct. Nous voulions proposer une expérience multisensorielle qui invite les participants à ralentir et à prendre conscience de l'instant présent.
 
@@ -17,6 +17,8 @@ Le projet a été réalisé en équipe avec Vanissa Pak, Tonny Lam, Tony Ton et 
 Nous avons commencé par réfléchir à la façon dont nous pouvions transformer une donnée biologique, comme le rythme cardiaque, en une expérience sensorielle.
 
 Nous nous sommes notamment inspirés de HEARTSYNC, une installation interactive qui utilise le biofeedback.
+
+![Premières pistes de réflexion et croquis du projet](images/PXL_20261105_190836053.jpg)
 
 Nous avons ensuite imaginé une installation dans laquelle un participant place son doigt sur un capteur de fréquence cardiaque KY-039. Les données sont ensuite transmises à un ordinateur pour être traitées et utilisées dans notre expérience visuelle et sonore.
 
@@ -40,13 +42,23 @@ J'ai aussi réalisé que le plus grand défi n'était pas nécessairement de fai
 
 J'ai également découvert une autre facette du processus de création en participant davantage à la fabrication physique de l'installation. La couture et l'installation des toiles m'ont notamment permis de sortir un peu de ce à quoi je suis habituée dans mes projets numériques.
 
-## Résultat
+## Résultat final
 
 Malgré les ajustements que nous avons dû faire en cours de route, nous avons réussi à créer une installation immersive qui transforme le rythme cardiaque en une animation visuelle projetée.
 
 Je trouve intéressant de voir comment notre idée initiale a évolué pour devenir quelque chose d'un peu différent, tout en conservant notre intention de départ : créer une expérience qui permet de ralentir et de porter attention à son propre rythme cardiaque.
 
 Ce projet m'a permis de toucher à plusieurs aspects de la création numérique et physique, et de mieux comprendre le travail nécessaire pour transformer une idée en une installation interactive.
+
+### Photos de la présentation
+
+![Installation et projection](Entré2/Images/20261210_140926.jpg)
+
+![Vue de l'installation](Entré2/Images/PXL_20261210_172606078.jpg)
+
+![Notre équipe lors de la présentation](Entré2/Images/PXL_20261210_190837309.jpg)
+
+![Expérience interactive](Entré2/Images/PXL_20261210_203444214.jpg)
 
 ## Membres de l'équipe
 
@@ -59,4 +71,4 @@ Ce projet m'a permis de toucher à plusieurs aspects de la création numérique 
 
 ## Fichiers du projet
 
-- Voir dossier Image
+Les expérimentations et les traces du processus sont présentées dans les dossiers du dépôt.
