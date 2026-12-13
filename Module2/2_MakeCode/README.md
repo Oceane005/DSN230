@@ -1,10 +1,10 @@
-# Module 2 — Jeu de course interactif 
+# Module 2 — Jeu de course interactif
 
 ## Description de l'exercice
 
 Dans ce module, j'ai poursuivi mes expérimentations avec la carte Adafruit en développant un petit jeu interactif à partir de son anneau lumineux.
 
-J'ai décidé de créer une course entre trois couleurs: le vert, le bleu et le mauve. Le joueur doit choisir la couleur qu'il souhaite encourager avant de lancer la course. Chaque couleur avance ensuite à une vitesse différente, déterminée aléatoirement, jusqu'à ce qu'une d'entre elles atteigne la ligne d'arrivée.
+J'ai décidé de créer une course entre trois couleurs : le vert, le bleu et le mauve. Le joueur doit choisir la couleur qu'il souhaite encourager avant de lancer la course. Chaque couleur avance ensuite à une vitesse différente, déterminée aléatoirement, jusqu'à ce qu'une d'entre elles atteigne la ligne d'arrivée.
 
 ## Ce que j'ai réalisé
 
@@ -28,9 +28,13 @@ J'ai également exploré la génération aléatoire et la création de rétroact
 
 Le résultat est un petit jeu de course interactif sur l'anneau lumineux de la carte Adafruit. Chaque partie propose une course différente et permet au joueur de choisir son participant avant le départ.
 
-# Module 2 — Ce que j'ai trouvé le plus intéressant
+---
 
-## Une course interactive avec des vitesses aléatoires
+# Réflexions personnelles
+
+## 1. Ce que j'ai trouvé le plus intéressant
+
+### Une course interactive avec des vitesses aléatoires
 
 L'expérimentation que j'ai trouvée la plus intéressante a été la création d'un petit jeu de course avec les DEL de la carte Adafruit. J'ai aimé l'idée de transformer quelque chose d'assez simple, comme un anneau lumineux, en un jeu interactif dans lequel l'utilisateur peut participer.
 
@@ -42,11 +46,13 @@ Cette expérimentation m'a permis de découvrir comment combiner plusieurs fonct
 
 J'aimerais éventuellement explorer davantage les possibilités de création de petits jeux interactifs avec les capteurs et les composants physiques.
 
-# Module 2 — Ce que j'ai trouvé le plus difficile
+## 2. Ce que j'ai trouvé le plus difficile
 
-## Gérer plusieurs actions simultanément
+### Gérer plusieurs actions simultanément
 
-C'était de façon générale pas un projet très dépéhisant pour moi, car j'ai déjà fait de la programmation dans le passé. Cependant, j'ai tout de même eu quelques défits. Ce que j'ai trouvé le plus difficile dans cette expérimentation à été de gérer le fonctionnement des trois couleurs pendant la course. Je devais faire en sorte que chacune avance à sa propre vitesse, sans que les mouvements des autres soient affectés.
+Comme j'avais déjà fait de la programmation dans le passé, ce projet ne m'a pas semblé particulièrement dépaysant. Cependant, j'ai tout de même rencontré quelques défis.
+
+Ce que j'ai trouvé le plus difficile dans cette expérimentation a été de gérer le fonctionnement des trois couleurs pendant la course. Je devais faire en sorte que chacune avance à sa propre vitesse, sans que les mouvements des autres soient affectés.
 
 Pour y arriver, j'ai créé des variables distinctes pour chaque couleur, notamment pour leur position, leur vitesse et leur temps d'avancement. J'ai utilisé des conditions pour déterminer quand chaque couleur devait avancer d'une position.
 
@@ -60,4 +66,4 @@ Une notion que j'aimerais continuer à explorer est la gestion de plusieurs év�
 
 ## Fichiers du projet
 
-Dans le dossier "code"
+Voir le dossier [code](code/).
