@@ -1,4 +1,4 @@
-# 10 décembre — Programmation du capteur KY-039 
+# 26 Novembre — Programmation du capteur KY-039 
 
 ## Développement du capteur de fréquence cardiaque
 
