@@ -2,7 +2,7 @@
 
 ## Développement du capteur de fréquence cardiaque
 
-Le 10 décembre, nous avons consacré une bonne partie de notre temps à programmer le capteur de fréquence cardiaque KY-039 pour notre projet À CŒUR OUVERT.
+Le 26 novembre, nous avons consacré une bonne partie de notre temps à programmer le capteur de fréquence cardiaque KY-039 pour notre projet À CŒUR OUVERT.
 
 Cette étape a été particulièrement difficile puisque nous n'avions jamais réalisé quelque chose de semblable auparavant. Nous devions réussir à récupérer les battements cardiaques d'une personne et à transformer ces données en informations utilisables par notre programme.
 
