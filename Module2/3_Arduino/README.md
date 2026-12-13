@@ -1,4 +1,4 @@
-# Module 2 — Amélioration du jeu de course 🏁
+# Module 2 — Amélioration du jeu de course
 
 ---
 
@@ -6,7 +6,7 @@
 
 Pour ce module, je n'ai pas eu le temps de développer un nouveau concept. J'ai donc décidé de reprendre mon jeu de course du module précédent afin de l'améliorer et d'explorer une autre façon de le programmer.
 
-Cette fois, j'ai retranscrit mon projet en C++ avec Arduino, en utilisant l'environnement de développement que j'avais à disposition. Le principe du jeu reste le même : trois couleurs (vert, bleu et violet) s'affrontent sur l'anneau lumineux de la Circuit Playground Express, et le joueur doit choisir son participant avant le départ.
+Cette fois, j'ai retranscrit mon projet en C++ avec Arduino, en utilisant l'environnement de développement que j'avais à ma disposition. Le principe du jeu reste le même : trois couleurs (vert, bleu et violet) s'affrontent sur l'anneau lumineux de la Circuit Playground Express, et le joueur doit choisir son participant avant le départ.
 
 ## Ce que j'ai réalisé
 
@@ -44,6 +44,10 @@ Ce que j'ai trouvé le plus intéressant dans cette expérimentation a été de 
 
 Je trouvais intéressant de pouvoir reprendre une idée que j'avais déjà réalisée, mais de découvrir comment la reconstruire autrement. Cela m'a permis de voir qu'un même projet pouvait être développé de différentes façons selon le langage et l'environnement utilisés.
 
+J'ai également apprécié pouvoir enrichir mon jeu initial avec de nouvelles fonctionnalités, notamment le compte à rebours et les animations de fin de partie.
+
+Cette expérience m'a permis de constater que les connaissances acquises dans un langage peuvent être réutilisées dans un autre, même lorsque la syntaxe et l'environnement de développement sont différents.
+
 ## 2. Ce que j'ai trouvé le plus difficile
 
 ### M'adapter à une nouvelle façon de programmer
@@ -64,4 +68,4 @@ J'aimerais continuer à explorer le C++ et Arduino afin de devenir plus à l'ais
 
 ## Fichiers du projet
 
-Dans le dossier "Code"
+Le programme Arduino est disponible dans le dossier [code](code/).
